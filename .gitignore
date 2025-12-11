@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+env/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large data files (do NOT upload to GitHub)
+data/raw/
+data/processed/reddit_posts_clean.csv
+data/processed/reddit_posts_with_sentiment.csv
+data/processed/reddit_posts_with_new_sentiment.csv
